@@ -1,9 +1,9 @@
 {
-  "version": "4.0.1",
-  "releaseUrl": "https://github.com/HassanElmathary/Aura/releases/tag/v4.0.1",
-  "downloadUrl": "https://github.com/HassanElmathary/Aura/releases/download/v4.0.1/Aura-Setup-4.0.1.exe",
-  "assetFileName": "Aura-Setup-4.0.1.exe",
-  "sha256": "bb83cdde2808a3e29d080ebb88e668c634b4a982b6ab84d321c4fa44a93daf64",
-  "changelog": "Fixes Claude Desktop after the BIM-Bot upgrade: old BIM-Bot connectors are removed whatever their name, Claude Desktop from the Microsoft Store is now set up too, and silent updates no longer stop on PCs with an old all-users install. Fully quit Claude Desktop (tray icon, Quit) and open it again after updating. BIM-Bot is now Aura: your access, Beta days, settings and data move over automatically. Close Revit and Navisworks before updating. Aura is in BETA: every user gets 14 days of access. Need more access? Contact Hassan on LinkedIn (linkedin.com/in/hassan-elmathary) or at help@elmthary.space.",
+  "version": "4.0.3",
+  "releaseUrl": "https://github.com/HassanElmathary/Aura/releases/tag/v4.0.3",
+  "downloadUrl": "https://github.com/HassanElmathary/Aura/releases/download/v4.0.3/Aura-Setup-4.0.3.exe",
+  "assetFileName": "Aura-Setup-4.0.3.exe",
+  "sha256": "3b496b354f5d19fff1e45780f2b87bf98dd4d2d70c1b9fbebb9d13d5949a9b89",
+  "changelog": "New: Power BI export for Revit and Navisworks. Export the whole model, the visible or hidden elements, or the selection, and open a ready-made report with an interactive 3D model, key figures, filters and linked data tables. Choose the 3D quality and see the file size before exporting. Fixes: Power BI reports from Aura open again in current Power BI Desktop, the update window is redesigned, Antigravity finds Aura again (switch Aura on for Antigravity in the Control Panel, then refresh its MCP servers), and uninstalling leaves no dead Aura entries in your AI apps. Close Revit and Navisworks before updating. Aura is in BETA: every user gets 14 days of access. Need more access? Contact Hassan on LinkedIn (linkedin.com/in/hassan-elmathary) or at help@elmthary.space.",
   "minVersion": "1.0.0"
 }
