@@ -1,9 +1,9 @@
 {
-  "version": "4.0.3",
-  "releaseUrl": "https://github.com/HassanElmathary/Aura/releases/tag/v4.0.3",
-  "downloadUrl": "https://github.com/HassanElmathary/Aura/releases/download/v4.0.3/Aura-Setup-4.0.3.exe",
-  "assetFileName": "Aura-Setup-4.0.3.exe",
-  "sha256": "3b496b354f5d19fff1e45780f2b87bf98dd4d2d70c1b9fbebb9d13d5949a9b89",
-  "changelog": "New: Power BI export for Revit and Navisworks. Export the whole model, the visible or hidden elements, or the selection, and open a ready-made report with an interactive 3D model, key figures, filters and linked data tables. Choose the 3D quality and see the file size before exporting. Fixes: Power BI reports from Aura open again in current Power BI Desktop, the update window is redesigned, Antigravity finds Aura again (switch Aura on for Antigravity in the Control Panel, then refresh its MCP servers), and uninstalling leaves no dead Aura entries in your AI apps. Close Revit and Navisworks before updating. Aura is in BETA: every user gets 14 days of access. Need more access? Contact Hassan on LinkedIn (linkedin.com/in/hassan-elmathary) or at help@elmthary.space.",
+  "version": "4.0.4",
+  "releaseUrl": "https://github.com/HassanElmathary/Aura/releases/tag/v4.0.4",
+  "downloadUrl": "https://github.com/HassanElmathary/Aura/releases/download/v4.0.4/Aura-Setup-4.0.4.exe",
+  "assetFileName": "Aura-Setup-4.0.4.exe",
+  "sha256": "fcf7659d9e1239962fadc81f0db32a13553f9468d04d53a8dc40480e2258cd31",
+  "changelog": "New: with full access, you can hide the Aura Beta message. Fixes: the update window always fits small screens. Coming from 4.0.1 or older? You also get Power BI export with an interactive 3D model, and Antigravity finds Aura again. Close Revit and Navisworks before updating. Aura is in BETA: every user gets 14 days of access. Need more? Email help@elmthary.space.",
   "minVersion": "1.0.0"
 }
